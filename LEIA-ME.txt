@@ -1,0 +1,14 @@
+ReSentir PsicoterapiaS — site
+
+Arquivos:
+- index.html  -> a página inteira (textos, cores, animações, links do WhatsApp)
+- img/        -> fotos da Ana Clara, logo e capas das Reflexões
+- .nojekyll   -> arquivo vazio que faz o GitHub Pages servir o site como está
+
+Para editar textos: abra o index.html e procure pelo texto que quer mudar.
+- Perguntas frequentes: procure por "const faqs"
+- Reflexões (títulos, resumos, texto de abertura): procure por "const posts"
+- Número do WhatsApp: procure por "const WA"
+
+Importante: o arquivo precisa se chamar exatamente index.html e ficar na raiz do repositório,
+com a pasta img ao lado dele.
